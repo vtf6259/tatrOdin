@@ -1,4 +1,4 @@
 # Implement tatr ls
 
-- STATUS: OPEN
+- STATUS: CLOSED
 - PRIORITY: 1000

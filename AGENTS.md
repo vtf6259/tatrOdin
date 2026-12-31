@@ -3,6 +3,7 @@
 ## Project
 - Small Odin CLI (`package tatr`, single source file: `main.odin`) implementing a task tracker compatible with [tsoding/tatr](https://github.com/tsoding/tatr).
 - **Format compatibility is required**: on-disk task DB must match tatr's layout/format. Do not "simplify" the format away from tatr.
+- **No cli compatibility required**: I do not want to deal with cli parity and I worry about copyright law since this is a BSD0 project and tsoding/tatr is GPLv2.
 - No README, tests, lint, or CI config in repo. `tasks/` is this project's real task DB: do not delete tasks unless you explicitly created them for debugging; prefer `tatr new` / task edits / status toggles.
 
 ## Commands (Odin, Windows)

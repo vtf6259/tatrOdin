@@ -1,4 +1,4 @@
 # Implement tatr toggle
 
 - STATUS: OPEN
-- PRIORITY: 100
+- PRIORITY: 400
