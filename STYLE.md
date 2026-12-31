@@ -1,0 +1,5 @@
+- Use camelCase for variable, procedure, and field names.
+- Use PascalCase for type names (structs, enums, unions, and distinct types).
+- Use tabs for indentation, not spaces.
+- Avoid trailing commas where the language syntax allows it.
+- Follow what PEP 8 says when this file does not specify something.
